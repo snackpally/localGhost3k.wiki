@@ -1,13 +1,13 @@
-What is our MVP?
+## What is our MVP?
 
-An interactive map application where users log in, find haunted locations, learn the histories, log stories and media of personal experiences, and share experiences with other users. 
+*An interactive map application where users log in, find haunted locations, learn the histories, log stories and media of personal experiences, and share experiences with other users.* 
 
-Project Roles
+## Project Roles
 
-Jamie Guay: history, frontend dev
-Sharon Fuller: backend dev, mapping
-Sydney Knox: history, frontend dev
-Zack Viente: project manager, frontend, backend
+* Jamie Guay: history, frontend dev
+* Sharon Fuller: backend dev, mapping
+* Sydney Knox: history, frontend dev
+* Zack Viente: project manager, frontend, backend
 
 
 
