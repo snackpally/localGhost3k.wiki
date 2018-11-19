@@ -1,6 +1,6 @@
 # This is an example of a user object
 
-`//User Object
+```//User Object
 [
   {
     "_id": ObjectId("54759eb3c090d83494e2d804"), //example id
@@ -24,4 +24,4 @@
     ]
   }
 ]
-`
+```
