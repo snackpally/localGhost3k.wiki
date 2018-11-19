@@ -4,8 +4,8 @@
 [
   {
     "_id": ObjectId("54759eb3c090d83494e2d804"), //example id
-    "first_name": "Zack",
-    "last_name": "Viente",
+    "first_name": "John",
+    "last_name": "Doe",
     "password": "1234",
     //dropdown menu with choices
     "reset_question": [
